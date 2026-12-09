@@ -1,13 +1,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Open Knowledge Foundation DE</title>
   <link rel="self" href="https://okfn.de/blog/atom.xml"/>
-  <updated>2026-11-25T00:00:00+0000</updated>
+  <updated>2026-12-09T00:00:00+0000</updated>
   <author>
     <name>Open Knowledge Foundation DE</name>
     <email>info@okfn.de</email>
     <uri>https://okfn.de</uri>
   </author>
   <id>https://okfn.de</id>
+  
+  <entry>
+    <title>Für eine resiliente Zivilgesellschaft: Die OKF stellt sich als Fiscal Host auf</title>
+    <link rel="alternate" href="https://okfn.de/blog/2026/12/f%C3%BCr-eine-resiliente-zivilgesellschaft-die-okf-stellt-sich-als-fiscal-host-auf/"/>
+    <id>https://okfn.de/blog/2026/12/f%C3%BCr-eine-resiliente-zivilgesellschaft-die-okf-stellt-sich-als-fiscal-host-auf/</id>
+    <published>2026-12-09T00:00:00+0000</published>
+    <updated>2026-12-09T00:00:00+0000</updated>
+    <summary>&lt;p&gt;&lt;strong&gt;Die OKF bietet ab 2027 &lt;a href=&#34;https://meta.wikimedia.org/wiki/Grants:Fiscal_sponsorships&#34; target=&#34;_blank&#34;&gt;Fiscal Hosting&lt;/a&gt; für eure Projekte an. Als Fiscal Host möchten wir Projekten und Initiativen ohne eigene Rechtsform ermöglichen, rechtssicher zu handeln, Spenden zu erhalten, Fördermittel zu nutzen, Personal einzustellen und vieles mehr. Mit über 15 Jahren Erfahrung und Einsatz für Transparenz, Offenheit und freies Wissen im Rücken wollen wir nun mit diesem Angebot die Resilienz der Zivilgesellschaft weiter stärken: Gute Ideen allein reichen nicht aus, es braucht engagierte Menschen, verlässliche Strukturen und Zeit für das Wesentliche, um Wirkung entfalten zu können.&lt;/strong&gt;&lt;/p&gt;</summary>
+  </entry>
   
   <entry>
     <title>Open Data Ranking 2026</title>
@@ -155,15 +164,6 @@ Im Vorfeld der im Eilverfahren durchgebrachten &lt;a href=&#34;https://www.parla
     <published>2026-02-11T00:00:00+0000</published>
     <updated>2026-02-11T00:00:00+0000</updated>
     <summary>&lt;p&gt;Die Kreislaufgesellschaft gilt als Schlüssel für Klima- und Ressourcenschutz. Produkte sollen langlebig, reparierbar und wiederverwendbar sein und Materialien so lange wie möglich in der Nutzung gehalten werden. Dafür ist es notwendig, dass sich möglichst viele daran beteiligen können, dafür braucht es zahlreiche technische Informationen und die Möglichkeit, diese rechtssicher einzusetzen. Doch die Realität sieht anders aus: In der EU liegt der Anteil zirkulär genutzter Materialien gerade einmal bei 11,5 Prozent. Gleichzeitig werden viele Produkte immer kurzlebiger. Ein zentrales, bislang unterschätztes Hindernis: geistige Eigentumsrechte.&lt;/p&gt;</summary>
-  </entry>
-  
-  <entry>
-    <title>Kabinettsbeschluss zum ÖkodesignG: Wichtige Fortschritte für Reparaturinitiativen</title>
-    <link rel="alternate" href="https://okfn.de/blog/2026/02/kabinettsbeschluss-zum-%C3%B6kodesigng-wichtige-fortschritte-f%C3%BCr-reparaturinitiativen/"/>
-    <id>https://okfn.de/blog/2026/02/kabinettsbeschluss-zum-%C3%B6kodesigng-wichtige-fortschritte-f%C3%BCr-reparaturinitiativen/</id>
-    <published>2026-02-01T00:00:00+0000</published>
-    <updated>2026-02-01T00:00:00+0000</updated>
-    <summary>&lt;p&gt;Mit dem Kabinettsbeschluss vom 26. Januar 2026 liegt nun der überarbeitete Entwurf des Ökodesign-Gesetzes (ÖkodesignG) vor, zu dem die &lt;a href=&#34;https://okfn.de/blog/2025/09/das-%C3%B6kodesigng-darf-die-zivilgesellschaft-nicht-benachteiligen/&#34; target=&#34;_blank&#34;&gt;OKF DE und die Open Hardware Allianz am 25.09.2025 Stellung bezogen haben&lt;/a&gt;. Nach der Prüfung des neuen Entwurfs (&lt;a href=&#34;https://dserver.bundestag.de/brd/2026/0045-26.pdf&#34; target=&#34;_blank&#34;&gt;Bundesrat-Drucksache 45/26&lt;/a&gt;)  und im Vergleich mit dem Referentenentwurf aus dem Sommer 2025 halten wir fest: &lt;strong&gt;Zentrale Kritikpunkte wurden aufgegriffen und der Zugang zu Ersatzteilen und reparaturrelevanten Informationen für zivilgesellschaftliche Reparateure, wie Reparaturinitiativen, deutlich verbessert.&lt;/strong&gt;&lt;/p&gt;</summary>
   </entry>
   
 </feed>
