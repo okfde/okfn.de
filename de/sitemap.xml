@@ -126,12 +126,42 @@
   </url><url>
     <loc>https://okfn.de/tags/fiscal-hosting/</loc>
     <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://okfn.de/en/tags/fiscal-hosting/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="de"
+                href="https://okfn.de/tags/fiscal-hosting/"
+                />
   </url><url>
     <loc>https://okfn.de/blog/2026/12/f%C3%BCr-eine-resiliente-zivilgesellschaft-die-okf-stellt-sich-als-fiscal-host-auf/</loc>
     <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://okfn.de/en/blog/2026/12/for-a-resilient-civil-society-okf-adds-services-as-fiscal-host/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="de"
+                href="https://okfn.de/blog/2026/12/f%C3%BCr-eine-resiliente-zivilgesellschaft-die-okf-stellt-sich-als-fiscal-host-auf/"
+                />
   </url><url>
     <loc>https://okfn.de/tags/okf/</loc>
     <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://okfn.de/en/tags/okf/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="de"
+                href="https://okfn.de/tags/okf/"
+                />
   </url><url>
     <loc>https://okfn.de/authors/okf/</loc>
     <lastmod>2026-12-09T00:00:00+00:00</lastmod>
@@ -174,6 +204,16 @@
   </url><url>
     <loc>https://okfn.de/tags/zivilgesellschaft/</loc>
     <lastmod>2026-12-09T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://okfn.de/en/tags/zivilgesellschaft/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="de"
+                href="https://okfn.de/tags/zivilgesellschaft/"
+                />
   </url><url>
     <loc>https://okfn.de/publikationen/self-repair-study/</loc>
     <lastmod>2026-11-27T00:00:00+00:00</lastmod>
