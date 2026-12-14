@@ -98,6 +98,32 @@
                 href="https://okfn.de/projekte/jugendhackt/"
                 />
   </url><url>
+    <loc>https://okfn.de/jobs/</loc>
+    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://okfn.de/en/jobs/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="de"
+                href="https://okfn.de/jobs/"
+                />
+  </url><url>
+    <loc>https://okfn.de/</loc>
+    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://okfn.de/en/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="de"
+                href="https://okfn.de/"
+                />
+  </url><url>
     <loc>https://okfn.de/authors/</loc>
     <lastmod>2026-12-09T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -174,19 +200,6 @@
                 rel="alternate"
                 hreflang="de"
                 href="https://okfn.de/authors/okf/"
-                />
-  </url><url>
-    <loc>https://okfn.de/</loc>
-    <lastmod>2026-12-09T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://okfn.de/en/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="de"
-                href="https://okfn.de/"
                 />
   </url><url>
     <loc>https://okfn.de/tags/</loc>
@@ -293,19 +306,6 @@
   </url><url>
     <loc>https://okfn.de/blog/2026/11/digitalpolitik-gibts-das-auch-f%C3%BCr-die-gesellschaft/</loc>
     <lastmod>2026-11-02T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://okfn.de/jobs/</loc>
-    <lastmod>2026-10-05T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://okfn.de/en/jobs/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="de"
-                href="https://okfn.de/jobs/"
-                />
   </url><url>
     <loc>https://okfn.de/tags/eu-kids-act/</loc>
     <lastmod>2026-09-30T00:00:00+00:00</lastmod>
