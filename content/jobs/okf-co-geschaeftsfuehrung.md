@@ -9,7 +9,7 @@ image:
   license_url: null
 tags: null
 title: "Neuer Job bei der OKF: Wir suchen eine (Co-)Geschäftsführung (TVL E14/S2, ab sofort, zunächst 1 Jahr befristet)"
-draft: 'true'
+draft: 'false'
 ---
 
 ## Wer wir sind
