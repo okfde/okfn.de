@@ -1,13 +1,23 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>Open Knowledge Foundation DE</title>
   <link rel="self" href="https://okfn.de/publikationen/atom.xml"/>
-  <updated>2026-11-27T00:00:00+0000</updated>
+  <updated>2026-12-21T00:00:00+0000</updated>
   <author>
     <name>Open Knowledge Foundation DE</name>
     <email>info@okfn.de</email>
     <uri>https://okfn.de</uri>
   </author>
   <id>https://okfn.de</id>
+  
+  <entry>
+    <title>Jugend hackt Labs Wirkungsbericht</title>
+    <link rel="alternate" href="https://okfn.de/publikationen/jugend-hackt-labs-wirkungsbericht/"/>
+    <id>https://okfn.de/publikationen/jugend-hackt-labs-wirkungsbericht/</id>
+    <published>2026-12-21T00:00:00+0000</published>
+    <updated>2026-12-21T00:00:00+0000</updated>
+    <summary>&lt;p&gt;Jugend hackt Labs sind kostenlose, regelmäßige Technik- und Bildungsangebote für Jugendliche zwischen 12 und 18 Jahren. In offenen Werkstätten und Workshops lernen sie Programmieren, Making und digitale Gestaltung und setzen sich kritisch mit den gesellschaftlichen Auswirkungen von Technologie auseinander. Die Angebote werden von lokalen Trägerorganisationen umgesetzt und von ehrenamtlichen Mentor*innen begleitet . Ziel ist es, digitale Kompetenzen, Selbstwirksamkeit und gesellschaftliche Teilhabe zu stärken.&lt;/p&gt;
+&lt;p&gt;Mit Unterstützung der Deutsche Bahn Stiftung ist aus zwei Protolabs im Jahr 2019 ein bundesweites Netzwerk mit 20 aktiven Standorten in zwölf Bundesländern entstanden. Die Open Knowledge Foundation Deutschland koordinierte den Netzwerkaufbau, etablierte gemeinsame Qualitätsstandards und Qualifizierungsangebote, schuf regelmäßige Vernetzungsformate und entwickelte frei zugängliche Bildungsmaterialien. 2025 wurden über 4.000 Jugendliche erreicht .&lt;/p&gt;</summary>
+  </entry>
   
   <entry>
     <title>Numerous, yet largely overlooked in politics: self-repairers</title>
@@ -139,15 +149,6 @@ Digitalisierungsausschusses des Schleswig-Holsteinischen Landtags nehmen wir Ste
     <published>2025-08-28T00:00:00+0000</published>
     <updated>2025-08-28T00:00:00+0000</updated>
     <summary>&lt;p&gt;Warum sind Schuldaten in Deutschland von häufig schlechter Qualität? Wie ließe sich das verbessern? Wer genau sollte Zugang zu welchen Daten haben? Diese und weitere Fragen haben wir im Rahmen der vorliegenden Kurzstudie zehn Expert*innen in halbstrukturierten Interviews gestellt, um einen Einblick in deren Einschätzung der Barrieren, Verbesserungsmöglichkeiten und normativen Grundsätze im Umgang mit Schuldaten in Deutschland zu bekommen.&lt;/p&gt;</summary>
-  </entry>
-  
-  <entry>
-    <title>Handlungsfähigkeit und Vertrauen zusammendenken</title>
-    <link rel="alternate" href="https://okfn.de/publikationen/anregungen-staatsmodernisierung/"/>
-    <id>https://okfn.de/publikationen/anregungen-staatsmodernisierung/</id>
-    <published>2025-08-19T00:00:00+0000</published>
-    <updated>2025-08-18T00:00:00+0000</updated>
-    <summary>&lt;p&gt;Ein moderner Staat muss nicht nur handlungsfähig, sondern auch vertrauenswürdig sein. Mit Blick auf die Staatsmodernisierungsagenda des BMDS unterbreiten wir in den drei zentralen Themenbereichen Strategisches Handeln, Daten &amp;amp; KI, Gesetzgebung Anregungen für Reformen.&lt;/p&gt;</summary>
   </entry>
   
 </feed>
